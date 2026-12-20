@@ -1,0 +1,25 @@
+# Dépendances et résultats de build locaux (recréés dans l'image)
+node_modules
+dist
+.angular
+.npm
+coverage
+reports
+
+# Git et éditeurs
+.git
+.gitignore
+.idea
+.vscode
+.editorconfig
+
+# Fichiers Docker et déploiement, inutiles pour le build
+Dockerfile
+.dockerignore
+docker-compose.yml
+k8s
+values.tpl.yaml
+
+# Divers
+*.md
+*.log
