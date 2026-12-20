@@ -40,3 +40,7 @@ testem.log
 # System files
 .DS_Store
 Thumbs.db
+
+# Cache npm et rapports de tests generes localement
+/.npm
+/reports
