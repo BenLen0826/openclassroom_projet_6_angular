@@ -44,3 +44,6 @@ Thumbs.db
 # Cache npm et rapports de tests generes localement
 /.npm
 /reports
+
+# Rapports JUnit generes par run-tests.sh
+/test-results
